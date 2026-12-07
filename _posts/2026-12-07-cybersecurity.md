@@ -1,7 +1,7 @@
 ---
 layout: "post"
 title: "The Only Cybersecurity Guide You Need"
-date: 2026-12-06 23:00:00 +0400
+date: 2026-12-06 12:00:00 +0400
 published: true
 ---
 

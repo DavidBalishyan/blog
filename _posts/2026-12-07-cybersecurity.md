@@ -92,3 +92,5 @@ Security is much cheaper to build in from day one than to bolt on after an incid
 Cybersecurity is not a finish line you cross once and forget about. Threats evolve, tools change, and new vulnerabilities pop up every week. The goal is not to become invulnerable, because total invulnerability does not exist. The goal is to raise the cost and effort of attacking you high enough that attackers move on to an easier target.
 
 Start with a password manager, turn on real 2FA, keep your systems updated, and back up your files. Everything else builds on top of that foundation.
+
+
